@@ -1,0 +1,30 @@
+# Career timeline for the profile page. Every field is either plain text or {en: ..., de: ...}.
+- when: { en: 2019 – present, de: seit 2019 }
+  role: { en: Founder and independent security consultant, de: Gründer und selbstständiger Security Consultant }
+  org: GG-Sec · Berlin
+  text:
+    en: Technical assessments and training for clients. Focus areas include application and infrastructure penetration testing, industrial systems, Kubernetes and vulnerability research.
+    de: Technische Prüfungen und Schulungen für Kunden. Schwerpunkte sind Penetrationstests von Anwendungen und Infrastruktur, industrielle Systeme, Kubernetes und Schwachstellenforschung.
+- when: { en: 2020 – present, de: seit 2020 }
+  role: { en: Team Lead Professional Services / Senior Security Consultant, de: Teamleiter Professional Services / Senior Security Consultant }
+  org: condignum GmbH
+  text:
+    en: Lead a team of approximately ten. Coordinate engagements and technical quality, perform penetration tests and attacker simulations, and evaluate how security products perform against realistic threats.
+    de: Leitung eines Teams von etwa zehn Personen. Koordination von Projekten und technischer Qualität, Penetrationstests und Angriffssimulationen sowie Bewertung von Sicherheitsprodukten gegen realistische Bedrohungen.
+- when: 2014 – 2018
+  role: { en: IT Security Consultant / Penetration Tester, de: IT-Security-Berater / Penetrationstester }
+  org: Berlin
+  text:
+    en: Technical security assessments. Public work from this period includes an OWASP talk on Java serialization and a jointly reported Cisco vulnerability.
+    de: Technische Sicherheitsprüfungen. Öffentlich sichtbar aus dieser Zeit sind ein OWASP-Vortrag zu Java-Serialisierung und eine gemeinsam gemeldete Cisco-Schwachstelle.
+- when: 2013 – 2014
+  role: { en: Intern and bachelor's thesis student, de: Praktikant und Bachelorand }
+  org: Berlin
+  text:
+    en: Developed an approach to automated evaluation of tool-generated security audit reports.
+    de: Entwicklung eines Ansatzes zur automatisierten Bewertung von werkzeuggenerierten Sicherheitsaudit-Berichten.
+- when: 2010 – 2013
+  role: { en: Early technical experience, de: Erste technische Erfahrungen }
+  text:
+    en: Roles and projects during my studies, including work with August-Ruf-Bildungszentrum and DAAD in New York, as well as web development.
+    de: Tätigkeiten und Projekte während des Studiums, unter anderem beim August-Ruf-Bildungszentrum und beim DAAD in New York, sowie Webentwicklung.

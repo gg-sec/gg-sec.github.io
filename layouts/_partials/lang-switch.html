@@ -1,0 +1,12 @@
+{{- /* Both languages; the other one links to this page's translation, or to that language's start page. */ -}}
+{{- $page := . }}
+{{- range $i, $home := site.Home.AllTranslations }}
+  {{- if $i }}<span class="sep" aria-hidden="true">/</span>{{ end }}
+  {{- if eq $home.Language.Lang $page.Language.Lang }}
+  <span class="current" aria-current="true">{{ upper $home.Language.Lang }}</span>
+  {{- else }}
+  {{- $target := $home }}
+  {{- range $page.Translations }}{{ if eq .Language.Lang $home.Language.Lang }}{{ $target = . }}{{ end }}{{ end }}
+  <a href="{{ $target.RelPermalink }}" hreflang="{{ $home.Language.Lang }}" lang="{{ $home.Language.Lang }}" data-lang="{{ $home.Language.Lang }}" title="{{ $home.Language.Label }}">{{ upper $home.Language.Lang }}</a>
+  {{- end }}
+{{- end }}

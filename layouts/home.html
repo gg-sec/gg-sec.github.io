@@ -1,0 +1,43 @@
+{{ define "main" }}
+{{- if eq .Language.Lang hugo.Sites.Default.Language.Lang }}
+  {{- with resources.Get "security.txt" | resources.ExecuteAsTemplate ".well-known/security.txt" . }}{{ .Publish }}{{ end }}
+{{- end }}
+<section class="hero">
+  {{ partial "bars.html" (dict "soft" "#EBEBE8") }}
+  <div class="wrap hero-inner">
+    <img class="divider" src="{{ "img/divider-ink.png" | relURL }}" alt="" width="673" height="367">
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.lead }}<p class="lead">{{ . }}</p>{{ end }}
+    {{ with .Params.meta }}<p class="meta">{{ . }}</p>{{ end }}
+  </div>
+</section>
+
+{{ with .Params.focus }}
+<section class="wrap focus">
+  {{ range $i, $f := . }}
+  <article>
+    <div class="num">{{ printf "%02d" (add $i 1) }}</div>
+    <h2>{{ $f.title }}</h2>
+    <p>{{ $f.text }}</p>
+  </article>
+  {{ end }}
+</section>
+{{ end }}
+
+{{ with .Content }}<section class="wrap home-text"><div class="prose">{{ . }}</div></section>{{ end }}
+
+{{ range slice "blog" "talks" }}
+  {{ with site.GetPage . }}
+    {{ $pages := partial "merged-pages.html" . }}
+    {{ if $pages }}
+    <section class="wrap listing">
+      <h2 class="section-head"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      <ul class="entries">
+        {{ range first 3 $pages }}{{ partial "entry.html" (dict "page" . "here" $) }}{{ end }}
+      </ul>
+      {{ if gt (len $pages) 3 }}<p class="more"><a href="{{ .RelPermalink }}">{{ if eq .Section "blog" }}{{ i18n "allPosts" }}{{ else }}{{ i18n "allTalks" }}{{ end }} →</a></p>{{ end }}
+    </section>
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ end }}

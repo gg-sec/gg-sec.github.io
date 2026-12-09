@@ -1,0 +1,82 @@
+baseURL = "https://www.gg-sec.com/"
+title = "GG-Sec – Johannes Bär IT-Security"
+
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = true
+# The root page picks the language from the browser (static/index.html).
+disableDefaultLanguageRedirect = true
+
+disableKinds = ["taxonomy", "term"]
+enableRobotsTXT = true
+
+[params]
+author = "Johannes Bär"
+email = "contact@gg-sec.com"
+linkedin = "https://www.linkedin.com/in/johannes-baer-34628386/"
+
+[params.pgp]
+email = "johannes.baer@gg-sec.com"
+fingerprint = "09F3 AB36 B6CE B67A A3C5  B28B 5C39 B0E8 64BD 849D"
+key = "/pgp.asc"
+
+[params.legal]
+company = "GG-Sec: Johannes Bär IT-Security"
+owner = "Johannes Bär"
+street = "Warschauer Straße 58a"
+city = "10243 Berlin"
+country = "Deutschland"
+vatId = "DE321341287"
+
+[languages.en]
+label = "English"
+locale = "en-US"
+weight = 1
+[languages.en.params]
+description = "Johannes Bär – penetration tester, security researcher and founder of GG-Sec in Berlin. Red and purple teaming, industrial systems, Kubernetes and application security."
+
+[languages.de]
+label = "Deutsch"
+locale = "de-DE"
+weight = 2
+[languages.de.params]
+description = "Johannes Bär – Penetrationstester, Security Researcher und Gründer von GG-Sec in Berlin. Red und Purple Teaming, industrielle Systeme, Kubernetes und Anwendungssicherheit."
+
+[[languages.en.menus.main]]
+name = "Profile"
+pageRef = "/about"
+weight = 10
+[[languages.en.menus.main]]
+name = "Blog"
+pageRef = "/blog"
+weight = 20
+[[languages.en.menus.main]]
+name = "Talks"
+pageRef = "/talks"
+weight = 30
+[[languages.en.menus.main]]
+name = "Contact"
+pageRef = "/contact"
+weight = 40
+
+[[languages.de.menus.main]]
+name = "Profil"
+pageRef = "/about"
+weight = 10
+[[languages.de.menus.main]]
+name = "Blog"
+pageRef = "/blog"
+weight = 20
+[[languages.de.menus.main]]
+name = "Vorträge"
+pageRef = "/talks"
+weight = 30
+[[languages.de.menus.main]]
+name = "Kontakt"
+pageRef = "/contact"
+weight = 40
+
+[markup.highlight]
+noClasses = false
+
+[markup.goldmark.parser.attribute]
+block = true

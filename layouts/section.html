@@ -1,0 +1,14 @@
+{{ define "main" }}
+<div class="wrap">
+  {{ partial "title.html" . }}
+  {{ $pages := partial "merged-pages.html" . }}
+  {{ if $pages }}
+  <ul class="entries">
+    {{ range $pages }}{{ partial "entry.html" (dict "page" . "here" $) }}{{ end }}
+  </ul>
+  {{ else }}
+  <p class="empty">{{ i18n "noPosts" }}</p>
+  {{ end }}
+  {{ with .Content }}<div class="prose section-text">{{ . }}</div>{{ end }}
+</div>
+{{ end }}

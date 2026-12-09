@@ -1,0 +1,21 @@
+{{- /* One line in a list of posts or talks. Context: dict "page" "here" (the page doing the listing).
+       Talks have no page of their own: their title links to the first entry in `links`. */ -}}
+{{- $p := .page }}
+{{- $href := $p.RelPermalink }}
+{{- $external := not $href }}
+{{- with $p.Params.links }}{{ if $external }}{{ $href = (index . 0).url }}{{ end }}{{ end }}
+{{- $other := and (not $external) (ne $p.Language.Lang .here.Language.Lang) }}
+{{- $fmt := ":date_medium" }}
+{{- if eq $p.Params.datePrecision "year" }}{{ $fmt = "2006" }}{{ else if eq $p.Params.datePrecision "month" }}{{ $fmt = "01/2006" }}{{ end }}
+<li class="entry">
+  <time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date | time.Format $fmt }}</time>
+  <div>
+    <a class="entry-title" href="{{ $href }}"{{ if $other }} hreflang="{{ $p.Language.Lang }}"{{ end }}>{{ $p.Title }}</a>
+    {{- if $other }} <span class="badge" title="{{ i18n "englishOnly" }}">{{ upper $p.Language.Lang }}</span>{{ end }}
+    {{- with $p.Params.event }}<div class="entry-meta">{{ . }}</div>{{ end }}
+    {{- with $p.Description }}<p class="entry-desc">{{ . }}</p>{{ end }}
+    {{- if and $external (gt (len $p.Params.links) 1) }}
+    <p class="entry-links">{{ range $i, $l := $p.Params.links }}{{ if $i }} · {{ end }}<a href="{{ $l.url }}">{{ $l.name }}</a>{{ end }}</p>
+    {{- end }}
+  </div>
+</li>
