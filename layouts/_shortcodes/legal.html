@@ -1,0 +1,9 @@
+{{- with site.Params.legal }}
+<address>
+  {{ .company }}<br>
+  {{ .owner }}<br>
+  {{ .street }}<br>
+  {{ .city }}<br>
+  {{ .country }}
+</address>
+{{- end }}

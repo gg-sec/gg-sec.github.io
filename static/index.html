@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GG-Sec – Johannes Bär IT-Security</title>
+<link rel="canonical" href="https://www.gg-sec.com/en/">
+<link rel="alternate" hreflang="en" href="https://www.gg-sec.com/en/">
+<link rel="alternate" hreflang="de" href="https://www.gg-sec.com/de/">
+<link rel="alternate" hreflang="x-default" href="https://www.gg-sec.com/">
+<link rel="icon" type="image/png" href="/img/favicon.png">
+<script>
+  (function () {
+    var lang;
+    try { lang = localStorage.getItem("lang"); } catch (e) {}
+    if (lang !== "de" && lang !== "en") {
+      lang = "en";
+      var wanted = navigator.languages || [navigator.language || ""];
+      for (var i = 0; i < wanted.length; i++) {
+        var code = String(wanted[i]).slice(0, 2).toLowerCase();
+        if (code === "de" || code === "en") { lang = code; break; }
+      }
+    }
+    location.replace("/" + lang + "/");
+  })();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=/en/"></noscript>
+</head>
+<body>
+<p><a href="/en/">English</a> · <a href="/de/">Deutsch</a></p>
+</body>
+</html>

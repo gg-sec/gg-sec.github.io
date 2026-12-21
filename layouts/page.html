@@ -1,0 +1,11 @@
+{{ define "main" }}
+<article class="wrap">
+  {{ partial "title.html" . }}
+  {{ if eq .Section "blog" }}
+  <p class="post-meta">
+    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time> · {{ .ReadingTime }} min
+  </p>
+  {{ end }}
+  <div class="prose">{{ .Content }}</div>
+</article>
+{{ end }}

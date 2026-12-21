@@ -1,0 +1,5 @@
+Contact: mailto:{{ site.Params.pgp.email }}
+Expires: {{ (now.AddDate 1 0 0).UTC.Format "2006-01-02T15:04:05Z" }}
+Encryption: {{ site.Params.pgp.key | absURL }}
+Preferred-Languages: en, de
+Canonical: {{ "/.well-known/security.txt" | absURL }}

@@ -1,0 +1,28 @@
+# Publicly credited vulnerability reports. Credits stay with the original employer and co-reporter.
+- year: 2023
+  id: CVE-2023-3313
+  url: https://vulnerability.circl.lu/vuln/cve-2023-3313
+  product: Trellix Enterprise Security Manager
+  finding: { en: Command injection in the certificate API, de: Command Injection in der Zertifikats-API }
+  credit: [Andre Waldhoff, Johannes Bär]
+  employer: condignum GmbH
+- year: 2023
+  id: CVE-2023-3314
+  url: https://vulnerability.circl.lu/vuln/cve-2023-3314
+  product: Trellix Enterprise Security Manager
+  finding: { en: Command injection through ZIP-file processing, de: Command Injection über die Verarbeitung von ZIP-Dateien }
+  credit: [Andre Waldhoff, Johannes Bär]
+  employer: condignum GmbH
+- year: 2023
+  id: CVE-2023-6070
+  url: https://vulnerability.circl.lu/vuln/cve-2023-6070
+  product: Trellix Enterprise Security Manager
+  finding: { en: Server-side request forgery in certificate validation, de: Server-Side Request Forgery bei der Zertifikatsprüfung }
+  credit: [Andre Waldhoff, Johannes Bär]
+  employer: condignum GmbH
+- year: 2018
+  id: CVE-2018-0328
+  url: https://vulnerability.circl.lu/vuln/cisco-sa-20180516-cucm-cup-xss
+  product: Cisco Unified Communications Manager and Unified Presence
+  finding: { en: Cross-site scripting in the web interface, de: Cross-Site Scripting in der Weboberfläche }
+  credit: [Johannes Bär, Martin Weiß]

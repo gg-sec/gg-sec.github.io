@@ -1,0 +1,14 @@
+{{- /* Career timeline from data/cv.yaml. */ -}}
+{{- $lang := .Page.Language.Lang }}
+<ol class="cv">
+  {{- range hugo.Data.cv }}
+  <li>
+    <div class="cv-when">{{ partial "t.html" (dict "v" .when "lang" $lang) }}</div>
+    <div class="cv-what">
+      <h3>{{ partial "t.html" (dict "v" .role "lang" $lang) }}</h3>
+      {{- with .org }}<div class="cv-org">{{ partial "t.html" (dict "v" . "lang" $lang) }}</div>{{ end }}
+      {{- with .text }}<p>{{ partial "t.html" (dict "v" . "lang" $lang) }}</p>{{ end }}
+    </div>
+  </li>
+  {{- end }}
+</ol>

@@ -1,0 +1,15 @@
+<footer class="site-footer">
+  {{ partial "bars.html" (dict "soft" "#232323") }}
+  <div class="wrap footer-inner">
+    <img class="mark" src="{{ "img/mark-full-white.png" | relURL }}" alt="" width="698" height="374">
+    {{- if not (.Eq (site.GetPage "/contact")) }}
+    <h2 class="footer-title">{{ i18n "contact" }}</h2>
+    {{ partial "contact-list.html" . }}
+    {{- end }}
+    <div class="footer-meta">
+      <span>© {{ now.Year }} {{ site.Params.legal.company }}</span>
+      {{- with site.GetPage "/legal" }}<a href="{{ .RelPermalink }}">{{ i18n "legal" }}</a>{{ end }}
+      {{- with site.Home.OutputFormats.Get "rss" }}<a href="{{ .RelPermalink }}">{{ i18n "rss" }}</a>{{ end }}
+    </div>
+  </div>
+</footer>

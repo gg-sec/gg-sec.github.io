@@ -1,0 +1,14 @@
+{{- /* Credited vulnerability reports from data/disclosures.yaml. */ -}}
+{{- $lang := .Page.Language.Lang }}
+<ol class="cv">
+  {{- range hugo.Data.disclosures }}
+  <li>
+    <div class="cv-when">{{ .year }}</div>
+    <div class="cv-what">
+      <h3><a href="{{ .url }}">{{ .id }}</a></h3>
+      <div class="cv-org">{{ .product }}</div>
+      <p>{{ partial "t.html" (dict "v" .finding "lang" $lang) }}. {{ i18n "creditedTo" }} {{ delimit .credit ", " (printf " %s " (i18n "and")) }}{{ with .employer }} ({{ . }}){{ end }}.</p>
+    </div>
+  </li>
+  {{- end }}
+</ol>
