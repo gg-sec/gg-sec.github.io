@@ -3,13 +3,13 @@ title: Profile
 lead: Penetration tester, security researcher and founder of GG-Sec · Berlin, Germany
 ---
 
-I started in security consulting in Berlin. My bachelor's thesis looked at a problem familiar to anyone who has received a scanner report: how do you turn a long list of findings into a judgement about what matters? I built an approach that used a vulnerability database and a criticality metric to evaluate security audit reports. I went on to test applications and infrastructure as a penetration tester. In 2018, Cisco credited my colleague Martin Weiß and me with reporting a cross-site scripting vulnerability in its communications software.
+I've worked as a penetration tester since 2014, starting in security consulting in Berlin with tests of applications and infrastructure.
 
-Since then, I've worked independently and as a consultant and team lead at condignum. I lead a team of around ten people working on penetration tests and adversary simulations. Alongside the technical work, I coordinate engagements, review findings and discuss their implications with clients. In a red-team exercise, I'm interested in whether a sequence of individually modest weaknesses can give someone access to a critical system. In a purple-team exercise, I work with defenders to establish which steps they could observe and where their visibility ended.
+Since 2019 I've worked independently with GG-Sec, and since 2020 also as a consultant and team lead at condignum. There I lead a team of around ten people working on penetration tests and adversary simulations. Alongside the technical work, I coordinate engagements, review findings and discuss their implications with clients. In a red-team exercise, I'm interested in whether a sequence of individually modest weaknesses can give someone access to a critical system. In a purple-team exercise, I work with defenders to establish which steps they could observe and where their visibility ended.
 
-Two areas have shaped my practice. One is operational technology, including the systems used to monitor and control electricity networks and industrial production. The other is Kubernetes, which I've worked on since 2019. In a cluster review, I look at the permissions and network access a workload actually receives. In an industrial assessment, the starting point is the process the equipment supports and the operational constraints on testing it.
+My work ranges from web applications, APIs and source code through Windows enterprise networks and cloud platforms to Kubernetes clusters and industrial control systems in energy and production. It also includes reverse engineering, vulnerability research and the evaluation of security products.
 
-I also teach and [speak about my work](/en/talks/). My conference sessions have covered Java serialization, Kubernetes attack surfaces and container runtime detection. More recently I've been investigating where language models help a reviewer follow an application's authorisation logic and where their conclusions need closer scrutiny.
+I regularly [speak about my work](/en/talks/) at conferences and meetups, including OWASP, sec4dev, IT-SECX and heise devSec. My sessions have covered Java serialization, process injection with Java in red-team assessments, Kubernetes attack surfaces and container runtime detection. Most recently I've spoken about where language models help a reviewer follow an application's authorisation logic and where their conclusions need closer scrutiny.
 
 ## Experience
 

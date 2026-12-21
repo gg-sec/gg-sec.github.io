@@ -15,14 +15,11 @@
   role: { en: IT Security Consultant / Penetration Tester, de: IT-Security-Berater / Penetrationstester }
   org: Berlin
   text:
-    en: Technical security assessments. Public work from this period includes an OWASP talk on Java serialization and a jointly reported Cisco vulnerability.
-    de: Technische Sicherheitsprüfungen. Öffentlich sichtbar aus dieser Zeit sind ein OWASP-Vortrag zu Java-Serialisierung und eine gemeinsam gemeldete Cisco-Schwachstelle.
+    en: Technical security assessments of applications and infrastructure. Public work from this period includes an OWASP talk on Java serialization.
+    de: Technische Sicherheitsprüfungen von Anwendungen und Infrastruktur. Öffentlich sichtbar aus dieser Zeit ist ein OWASP-Vortrag zu Java-Serialisierung.
 - when: 2013 – 2014
   role: { en: Intern and bachelor's thesis student, de: Praktikant und Bachelorand }
   org: Berlin
-  text:
-    en: Developed an approach to automated evaluation of tool-generated security audit reports.
-    de: Entwicklung eines Ansatzes zur automatisierten Bewertung von werkzeuggenerierten Sicherheitsaudit-Berichten.
 - when: 2010 – 2013
   role: { en: Early technical experience, de: Erste technische Erfahrungen }
   text:
